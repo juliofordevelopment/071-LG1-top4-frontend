@@ -1,0 +1,118 @@
+/* [project]/styles/layout.module.css [client] (css) */
+.layout-module__tIeA0q__layout {
+  width: 700px;
+  margin: 20px auto;
+}
+
+.layout-module__tIeA0q__title {
+  text-align: center;
+  margin: 10px;
+  font-size: 24px;
+}
+
+/* [project]/styles/coding-assistant.module.css [client] (css) */
+.coding-assistant-module__Drcimq__container {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.coding-assistant-module__Drcimq__inputSection {
+  flex-direction: column;
+  gap: 10px;
+  display: flex;
+}
+
+.coding-assistant-module__Drcimq__textarea {
+  resize: vertical;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  width: 100%;
+  padding: 10px;
+  font-size: 14px;
+}
+
+.coding-assistant-module__Drcimq__generateBtn {
+  color: #fff;
+  cursor: pointer;
+  background-color: #4a90d9;
+  border: none;
+  border-radius: 4px;
+  padding: 10px 20px;
+  font-size: 14px;
+}
+
+.coding-assistant-module__Drcimq__generateBtn:hover {
+  background-color: #357abd;
+}
+
+.coding-assistant-module__Drcimq__generateBtn:disabled {
+  cursor: not-allowed;
+  background-color: #ccc;
+}
+
+.coding-assistant-module__Drcimq__loading {
+  color: #666;
+  margin-top: 15px;
+  padding: 10px;
+  font-style: italic;
+}
+
+.coding-assistant-module__Drcimq__results {
+  margin-top: 20px;
+}
+
+.coding-assistant-module__Drcimq__statusSuccess {
+  color: #155724;
+  background-color: #d4edda;
+  border-radius: 4px;
+  margin-bottom: 15px;
+  padding: 10px;
+}
+
+.coding-assistant-module__Drcimq__statusError {
+  color: #721c24;
+  background-color: #f8d7da;
+  border-radius: 4px;
+  margin-bottom: 15px;
+  padding: 10px;
+}
+
+.coding-assistant-module__Drcimq__attempts {
+  opacity: .8;
+  font-size: 12px;
+}
+
+.coding-assistant-module__Drcimq__section {
+  margin-bottom: 15px;
+}
+
+.coding-assistant-module__Drcimq__sectionTitle {
+  color: #333;
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+.coding-assistant-module__Drcimq__codeBlock {
+  color: #d4d4d4;
+  background-color: #1e1e1e;
+  border-radius: 4px;
+  padding: 15px;
+  font-family: Courier New, monospace;
+  font-size: 13px;
+  line-height: 1.5;
+  overflow-x: auto;
+}
+
+.coding-assistant-module__Drcimq__outputBlock {
+  white-space: pre-wrap;
+  background-color: #f5f5f5;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  padding: 15px;
+  font-family: Courier New, monospace;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+/*# sourceMappingURL=styles_851cc360._.css.map*/
